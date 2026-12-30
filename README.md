@@ -48,8 +48,7 @@ Building reliable web & database systems, aiming for **Full-Stack** mastery and 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SIRO05&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="SIRO05 GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIRO05&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="165" />
+<img src="https://streak-stats.demolab.com?user=SIRO05&theme=github-dark-blue&hide_border=true" alt="SIRO05 GitHub Streak" />
 
 </div>
 
